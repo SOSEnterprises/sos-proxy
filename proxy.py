@@ -6,7 +6,7 @@ import urllib.request
 import os
 
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
-API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 ALLOWED_ORIGIN = os.environ.get("ALLOWED_ORIGIN", "*")
 
 class ProxyHandler(BaseHTTPRequestHandler):
